@@ -1,0 +1,7 @@
+# LabVIEW 文件关联专用 diff/merge 工具
+*.vi diff=labview merge=labview
+*.lvproj diff=labview merge=labview
+*.ctl diff=labview merge=labview
+*.lvlib diff=labview merge=labview
+*.lvclass diff=labview merge=labview
+*.llb diff=labview merge=labview

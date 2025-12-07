@@ -1,0 +1,27 @@
+# LabVIEW 备份文件
+*.vi.bak
+*.ctl.bak
+*.lvproj.bak
+*.lvlib.bak
+*.lvclass.bak
+*.rtproj.bak
+
+# 临时/状态文件
+*.lvlps  # 项目状态文件（本地布局、断点等）
+*.cache  # 缓存文件
+*.tmp
+*.temp
+
+# 编译/生成文件（本地生成，不上传）
+*.llb
+*.exe
+*.dll
+*.lvx
+*.nib
+*.app
+
+# 系统/日志文件
+*.log
+Thumbs.db
+.DS_Store
+*.swp
